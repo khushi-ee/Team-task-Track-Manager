@@ -47,13 +47,13 @@ export default function Login() {
           <div>
             <label className="label">Email</label>
             <div className="relative">
-              <Mail size={18} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400" />
+              <Mail size={18} className="absolute right-3.5 top-1/2 -translate-y-1/2 text-gray-400" />
               <input
                 type="email"
                 required
                 value={form.email}
                 onChange={(e) => setForm({ ...form, email: e.target.value })}
-                className="input pl-10"
+                className="input pr-10"
                 placeholder="you@example.com"
                 autoComplete="email"
               />
@@ -63,13 +63,13 @@ export default function Login() {
           <div>
             <label className="label">Password</label>
             <div className="relative">
-              <Lock size={18} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400" />
+              <Lock size={18} className="absolute right-3.5 top-1/2 -translate-y-1/2 text-gray-400" />
               <input
                 type="password"
                 required
                 value={form.password}
                 onChange={(e) => setForm({ ...form, password: e.target.value })}
-                className="input pl-10"
+                className="input pr-10"
                 placeholder="••••••••"
                 autoComplete="current-password"
               />

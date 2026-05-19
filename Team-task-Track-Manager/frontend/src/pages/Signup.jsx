@@ -48,12 +48,12 @@ export default function Signup() {
           <div>
             <label className="label">Full name</label>
             <div className="relative">
-              <User size={18} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400" />
+              <User size={18} className="absolute right-3.5 top-1/2 -translate-y-1/2 text-gray-400" />
               <input
                 required
                 value={form.name}
                 onChange={(e) => setForm({ ...form, name: e.target.value })}
-                className="input pl-10"
+                className="input pr-10"
                 placeholder="Jane Doe"
               />
             </div>
@@ -62,13 +62,13 @@ export default function Signup() {
           <div>
             <label className="label">Email</label>
             <div className="relative">
-              <Mail size={18} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400" />
+              <Mail size={18} className="absolute right-3.5 top-1/2 -translate-y-1/2 text-gray-400" />
               <input
                 type="email"
                 required
                 value={form.email}
                 onChange={(e) => setForm({ ...form, email: e.target.value })}
-                className="input pl-10"
+                className="input pr-10"
                 placeholder="you@example.com"
               />
             </div>
@@ -77,14 +77,14 @@ export default function Signup() {
           <div>
             <label className="label">Password</label>
             <div className="relative">
-              <Lock size={18} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400" />
+              <Lock size={18} className="absolute right-3.5 top-1/2 -translate-y-1/2 text-gray-400" />
               <input
                 type="password"
                 required
                 minLength={6}
                 value={form.password}
                 onChange={(e) => setForm({ ...form, password: e.target.value })}
-                className="input pl-10"
+                className="input pr-10"
                 placeholder="At least 6 characters"
               />
             </div>
